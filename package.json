@@ -1,0 +1,16 @@
+{
+  "name": "library-book-issue-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Q1 - Library Book Issue API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
